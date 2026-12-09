@@ -1,20 +1,20 @@
 {
-  "name": "remux",
-  "package": "remux",
-  "version": "1.0.0",
-  "title": "مكتبة remux — مكتبة rpipe للغة APL للغة APL",
-  "description": "مكتبة rpipe للغة APL. كلمات عربية للغة APL تلف حزمة rpipe.",
-  "entry": "remux_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "remux"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "remux"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-remux"
+ "name": "remux",
+ "package": "remux",
+ "version": "1.0.0",
+ "title": "مكتبة remux للغة APL",
+ "description": "مكتبة rpipe للغة APL. كلمات عربية للغة APL تلف حزمة rpipe.",
+ "entry": "remux_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "remux"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "remux"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-remux"
 }
